@@ -128,6 +128,23 @@ public class MyApp extends Application {
         android:name=".dagger.MyApp"
         ...
 ```
+
+**Injection** (*MainActivity.java*)
+```java
+    ....
+    @Inject
+    MyClass mMyObject;
+    ....
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+      
+        ((MyApp) getApplication()).getAppComponent().inject(this);
+       ...
+}
+```
+
 ## Object Box
 **app/build.gradle**
 ```gradle
@@ -153,6 +170,38 @@ allprojects {
         ...
         maven { url "http://objectbox.net/beta-repo/" }
     }
+}
+```
+Create at least one entity class, e.g.:
+**MyEntity.java**
+```java
+@Entity
+public class MyEntity{
+    @Id long id;
+    String content;
+}
+```
+**Dagger 2 module for ObjectBox**
+```java
+@Module
+public class ObjectBoxModule {
+    private BoxStore mStore;
+
+    public ObjectBoxModule(MyApp application) {
+        mStore = MyObjectBox.builder().androidContext(application).build();
+    }
+
+    @Provides
+    @Singleton
+    BoxStore provideBoxStore() {
+        return mStore;
+    }
+
+    @Provides
+    Box<MyEntity> provideBoxForTMyEntity() {
+        return mStore.boxFor(MyEntity.class);
+    }
+
 }
 ```
 ## ButterKnife
