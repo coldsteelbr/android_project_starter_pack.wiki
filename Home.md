@@ -30,3 +30,31 @@ dependencies {
     provided "javax.annotation:jsr250-api:1.0"
 }
 ```
+
+## Object Box
+**app/build.gradle**
+```gradle
+apply plugin: 'io.objectbox'
+```
+
+**Root build.gradle**
+```gradle
+buildscript {
+    ....
+    repositories {
+        ....
+        maven { url "http://objectbox.net/beta-repo/" }
+    }
+    dependencies {
+        ....
+        classpath "io.objectbox:objectbox-gradle-plugin:1.0.1"
+    }
+}
+ 
+allprojects {
+    repositories {
+        ...
+        maven { url "http://objectbox.net/beta-repo/" }
+    }
+}
+```
