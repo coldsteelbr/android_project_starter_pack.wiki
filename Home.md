@@ -10,7 +10,7 @@ android {
         main {
             res.srcDirs = [
                     "src/main/res/app",
-                    "src/main/res/flashlight"
+                    "src/main/res/mySpecificApp"
             ]
         }
     }
