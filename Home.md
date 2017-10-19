@@ -118,8 +118,16 @@ public class MyApp extends Application {
     }
 }
 ```
+**AndroidManifest**
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<manifest ...>
 
-
+    <application
+        android:allowBackup="true"
+        android:name=".dagger.MyApp"
+        ...
+```
 ## Object Box
 **app/build.gradle**
 ```gradle
