@@ -31,7 +31,7 @@ dependencies {
 }
 ```
 ### Quick start
-***app/dagger**package*
+***app/dagger** (package)*
 **AppModule.java**
 ```java
 import android.app.Application;
@@ -56,7 +56,7 @@ public class AppModule {
     }
 }
 ```
-**AnyModule**
+**AnyModule.java**
 ```java
 @Module
 public class AnyModule {
@@ -69,8 +69,8 @@ public class AnyModule {
 
     @Provides
     @Singleton
-    BoxStore provideBoxStore() {
-        return mSomething;
+    SomeSingleton provideSomeSingleton() {
+        return mSomeSingleton;
     }
 
     @Provides
