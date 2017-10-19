@@ -61,7 +61,21 @@ allprojects {
 ## ButterKnife
 **app/build.gradle**
 ```gradle
+dependencies {
+....
     // ButterKnife
     compile 'com.jakewharton:butterknife:8.8.1'
     annotationProcessor 'com.jakewharton:butterknife-compiler:8.8.1'
+}
+```
+## Widgets
+```gradle
+dependencies {
+....
+    // RecyclerView
+    implementation 'com.android.support:recyclerview-v7:26.1.0'
+
+    // Design Support library
+    implementation 'com.android.support:design:26.1.0'
+}
 ```
