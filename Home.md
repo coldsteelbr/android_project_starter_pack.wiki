@@ -1,4 +1,4 @@
-# Resource directories
+## Resource directories
 
 Create "app" for app-wide resources, and any other necessary directories for package-specific resources. Add following code to you app Gradle file:
 
@@ -17,3 +17,16 @@ android {
 }
 ```
 Move resource folders to just created ones according to their purpose.
+
+## Dagger 2
+
+**app/build.gradle**
+```gradle
+dependencies {
+....
+    // Dagger 2
+    compile "com.google.dagger:dagger:2.11"
+    annotationProcessor "com.google.dagger:dagger-compiler:2.11"
+    provided "javax.annotation:jsr250-api:1.0"
+}
+```
