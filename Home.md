@@ -198,7 +198,7 @@ public class ObjectBoxModule {
     }
 
     @Provides
-    Box<MyEntity> provideBoxForTMyEntity() {
+    Box<MyEntity> provideBoxForMyEntity() {
         return mStore.boxFor(MyEntity.class);
     }
 
