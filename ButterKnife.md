@@ -1,7 +1,5 @@
 **[Official docs](https://jakewharton.github.io/butterknife/)**
 
-## ButterKnife
-
 **app/build.gradle**
 ```gradle
 dependencies {
