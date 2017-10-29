@@ -1,6 +1,6 @@
+**[Official docs](https://jakewharton.github.io/butterknife/)**
 
 ## ButterKnife
-**[OD](https://jakewharton.github.io/butterknife/)**
 
 **app/build.gradle**
 ```gradle
