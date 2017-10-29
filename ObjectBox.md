@@ -1,5 +1,5 @@
-[[OD]](http://objectbox.io/documentation/)
-## Object Box
+**[Official docs](http://objectbox.io/documentation/)**
+
 **app/build.gradle**
 ```gradle
 apply plugin: 'io.objectbox'
