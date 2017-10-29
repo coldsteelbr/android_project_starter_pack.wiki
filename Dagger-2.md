@@ -1,9 +1,6 @@
 **[Official docs](https://google.github.io/dagger/)**    
 **[CodePath docs](https://github.com/codepath/android_guides/wiki/Dependency-Injection-with-Dagger-2)**
 
-***
-
-## Dagger 2
 
 **app/build.gradle**
 ```gradle
