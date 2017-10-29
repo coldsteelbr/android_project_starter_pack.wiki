@@ -1,5 +1,7 @@
 
 ## ButterKnife
+**Official docs:** [https://jakewharton.github.io/butterknife/](https://jakewharton.github.io/butterknife/)
+
 **app/build.gradle**
 ```gradle
 dependencies {
@@ -9,4 +11,3 @@ dependencies {
     annotationProcessor 'com.jakewharton:butterknife-compiler:8.8.1'
 }
 ```
-Official docs: [https://jakewharton.github.io/butterknife/](https://jakewharton.github.io/butterknife/)
