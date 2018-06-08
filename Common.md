@@ -1,6 +1,6 @@
 ## Resource directories
 
-Create **_res/app_** for app-wide resources, and any other necessary directories for package-specific resources. Add following code to you app Gradle file:
+Create **_res/app_** for app-wide resources, and any other necessary directories for package-specific resources. Add following code to your app Gradle file:
 
 **app/build.gradle**
 ```gradle
